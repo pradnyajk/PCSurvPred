@@ -72,14 +72,19 @@ PCSurvPred/
 └── .gitattributes
 ````
 ## Main Components
-````
+
 `pcsurvpred_multimodal_mlp.py` — Training pipeline for the PCSurvPred multimodal MLP model.
+
 `prediction/pcsurvpred_predict.py` — Inference script for generating patient-level survival risk scores.
+
 `model/pcsurvpred_model.pt` — Trained PCSurvPred model checkpoint.
+
 `model/pcsurvpred_preprocessing.joblib` — Saved preprocessing artifacts used during inference.
+
 `multimodal_fixed/final_summary.csv` — Summary of model results.
+
 `multimodal_fixed/run_meta.csv` — Metadata associated with the model run.
-````
+
 ---
 
 ## Data
